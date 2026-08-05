@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Lois Opadeji 👋
 
-<!--
-**Loisopadeji/loisopadeji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst → Data Scientist** | B.Sc Statistics | M.Sc Data Science Management (in progress) | Abuja, Nigeria
 
-Here are some ideas to get you started:
+I build end-to-end analytics and machine learning projects: querying and joining multi-table datasets with **SQL (MySQL)**, engineering cleaning and preprocessing pipelines in **Python (Pandas, NumPy)**, training classification models with **Scikit-learn and XGBoost**, handling class imbalance with **SMOTE** / **ADASYN** and interpreting predictions with **SHAP**. I ground my modelling in statistical rigour (hypothesis testing, ANOVA, A/B testing) from over a decade of analytical work across public-sector procurement, business operations, and community development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My projects apply these methods to problems in **health, education,finance and retail**, and I translate results into decision-ready dashboards in **Tableau and Power BI**. I also design and deploy **KoboToolbox** instruments for field data collection in marginalised communities, where instrument quality determines the quality of every decision that follows.
+
+As Founder of **For Little Girls Empowerment Hub**, I run data-informed mentorship programmes that have reached 200+ young women, using field evidence to shape programme design and measure outcomes.
+
+📌 Open to data science and analytics roles where rigorous analysis supports measurable impact.
+
+## 🔧 Tech Stack
+
+- **Languages:** Python (Pandas, NumPy, Scikit-learn), SQL (MySQL), PySpark
+- **Machine Learning:** Random Forest, Gradient Boosting, XGBoost, Logistic Regression, SMOTE, SHAP
+- **Statistics:** Hypothesis Testing, ANOVA, A/B Testing, Correlation Analysis
+- **Data Tools:** Tableau, Power BI, Advanced Excel, Matplotlib, MLxtend, KoboToolbox
+- **Other:** Git, Docker | Exposure to AWS, NoSQL, NLP & LLMs
+
+## 📊 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Gender Parity in Education Analysis](https://github.com/loisopadeji/gender-education-parity-analysis) | Predictive model (76% accuracy) identifying dropout risk factors using UNESCO & World Bank data, with a Tableau policy dashboard | Python, SQL, Tableau |
+| [Health Insurance Claim Prediction](https://github.com/loisopadeji/health-claim-prediction-model) | XGBoost classifier (82% accuracy) predicting high-cost claimants from 50,000+ records, interpreted with SHAP | Python, Scikit-learn, XGBoost, SQL |
+| [Market Basket Analysis](https://github.com/loisopadeji/market-basket-analysis) | Association rule mining uncovering high-confidence product bundles for cross-sell strategy | Python, MLxtend, Power BI |
+| [Retail Sales Analysis Dashboard](https://github.com/loisopadeji/retail-sales-analysis-dashboard) | Interactive dashboards tracking revenue and seasonal trends across multi-year retail data | Excel, Power Query, Pivot Tables |
+
+## 🎓 Education & Certifications
+
+- **M.Sc Data Science Management** — Rome Business School Nigeria (2025–Present)
+- **B.Sc Statistics** — University of Abuja
+- Google Data Analytics Professional Certificate — Coursera (In Progress)
+- Certifications in Data Science (2025) & Data Analysis (2024) — TechSphere Academy
+
+## 📫 Connect With Me
+
+- 📧 [lois.opadeji@gmail.com](mailto:lois.opadeji@gmail.com)
+- 💼 [LinkedIn](https://linkedin.com/in/loisopadeji)
+
+---
+⭐ *Currently building: end-to-end data science projects — from SQL pipelines to interpretable ML models.*
