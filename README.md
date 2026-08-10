@@ -23,7 +23,7 @@ As Founder of **For Little Girls Empowerment Hub**, I run data-informed mentorsh
 | Project | Description | Tech |
 |---|---|---|
 | [Gender Parity in Education Analysis](https://github.com/loisopadeji/gender-parity-education) | Extracted and reshaped 4 UNESCO/World Bank development indicators for 47 Sub-Saharan African countries (2000-2021) via API into a clean 594-observation analytical dataset, then built an interactive Tableau dashboard. | Python, World Bank API, Tableau |
-| [Health Insurance Claim Prediction](https://github.com/loisopadeji/health-claim-prediction-model) | XGBoost classifier (82% accuracy) predicting high-cost claimants from 50,000+ records, interpreted with SHAP | Python, Scikit-learn, XGBoost, SQL |
+| [Health Insurance Claim Prediction](https://github.com/loisopadeji/hospital-readmission-prediction) |  Achieved ROC-AUC of 0.64 with XGBoost, in line with published benchmarks; threshold tuning raised recall from 0% to 65% of 30-day readmissions, with SHAP identifying discharge destination, age and length of stay as leading risk drivers| Python, Scikit-learn, XGBoost, SQL |
 | [Market Basket Analysis](https://github.com/loisopadeji/market-basket-analysis) | Association rule mining uncovering high-confidence product bundles for cross-sell strategy | Python, MLxtend, Power BI |
 | [Retail Sales Analysis Dashboard](https://github.com/loisopadeji/retail-sales-analysis-dashboard) | Interactive dashboards tracking revenue and seasonal trends across multi-year retail data | Excel, Power Query, Pivot Tables |
 
