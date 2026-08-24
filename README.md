@@ -4,8 +4,7 @@
 
 I build end-to-end analytics and machine learning projects: querying and joining multi-table datasets with **SQL (MySQL)**, engineering cleaning and preprocessing pipelines in **Python (Pandas, NumPy)**, training classification models with **Scikit-learn and XGBoost**, handling class imbalance with **SMOTE** / **ADASYN** and interpreting predictions with **SHAP**. I ground my modelling in statistical rigour (hypothesis testing, ANOVA, A/B testing) from over a decade of analytical work across public-sector procurement, business operations, and community development.
 
-My projects apply these methods to problems in **health, education,finance and retail**, and I translate results into decision-ready dashboards in **Tableau and Power BI**. I also design and deploy **KoboToolbox** instruments for field data collection in marginalised communities, where instrument quality determines the quality of every decision that follows.
-
+My projects apply these methods to problems in **health, education,finance and retail**, and I translate results into decision-ready dashboards in **Tableau and Power BI**. I also design and deploy **KoboToolbox** instruments for field data collection in marginalised communities, where data quality directly impacts every decision that follows
 As Founder of **For Little Girls Empowerment Hub**, I run data-informed mentorship programmes that have reached 200+ young women, using field evidence to shape programme design and measure outcomes.
 
 📌 Open to data science and analytics roles where rigorous analysis supports measurable impact.
