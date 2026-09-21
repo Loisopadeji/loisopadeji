@@ -14,7 +14,7 @@ As Founder of **For Little Girls Empowerment Hub**, I run data-informed mentorsh
 - **Languages:** Python (Pandas, NumPy, Scikit-learn), SQL (MySQL), PySpark
 - **Machine Learning:** Random Forest, Gradient Boosting, XGBoost, Logistic Regression, SMOTE, SHAP
 - **Statistics:** Hypothesis Testing, ANOVA, A/B Testing, Correlation Analysis
-- **Data Tools:** Tableau, Power BI, Advanced Excel, Matplotlib, MLxtend, KoboToolbox
+- **Data Tools:** Tableau, Power BI, Advanced Excel, Matplotlib, MLxtend, KoboToolbox, Streamlit
 - **Other:** Git, Docker | Exposure to AWS, NoSQL, NLP & LLMs
 
 ## 📊 Featured Projects
@@ -28,10 +28,10 @@ As Founder of **For Little Girls Empowerment Hub**, I run data-informed mentorsh
 
 ## 🎓 Education & Certifications
 
-- **M.Sc Data Science Management** — Rome Business School Nigeria (2025–Present)
-- **B.Sc Statistics** — University of Abuja
-- Google Data Analytics Professional Certificate — Coursera (In Progress)
-- Certifications in Data Science (2025) & Data Analysis (2024) — TechSphere Academy
+- **M.Sc Data Science Management**: Rome Business School Nigeria (2025–Present)
+- **B.Sc Statistics**: University of Abuja
+- Google Data Analytics Professional Certificate: Coursera (In Progress)
+- Certifications in Data Science (2025) & Data Analysis (2024): TechSphere Academy
 
 ## 📫 Connect With Me
 
@@ -39,4 +39,4 @@ As Founder of **For Little Girls Empowerment Hub**, I run data-informed mentorsh
 - 💼 [LinkedIn](https://linkedin.com/in/loisopadeji)
 
 ---
-⭐ *Currently building: end-to-end data science projects — from SQL pipelines to interpretable ML models.*
+⭐ *Currently building: An end-to-end data science projects, from SQL pipelines, then to ML modeles and finally using explanable AI.*
