@@ -1,6 +1,6 @@
 # Hi, I'm Lois Opadeji 👋
 
-**Data Analyst → Data Scientist** | B.Sc Statistics | M.Sc Data Science Management (in progress) | Abuja, Nigeria
+**Data Scientist** | B.Sc Statistics | M.Sc Data Science | Abuja, Nigeria
 
 I build end-to-end analytics and machine learning projects: querying and joining multi-table datasets with **SQL (MySQL)**, engineering cleaning and preprocessing pipelines in **Python (Pandas, NumPy)**, training classification models with **Scikit-learn and XGBoost**, handling class imbalance with **SMOTE** / **ADASYN** and interpreting predictions with **SHAP**. I ground my modelling in statistical rigour (hypothesis testing, ANOVA, A/B testing) from over a decade of analytical work across public-sector procurement, business operations, and community development.
 
